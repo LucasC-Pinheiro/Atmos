@@ -1,13 +1,13 @@
 import React from 'react';
-import { ImageBackground, StyleSheet, ViewStyle } from 'react-native';
+import { Image, ImageBackground, ImageStyle, StyleSheet, ViewStyle } from 'react-native';
 
 interface HomeBackgroundProps {
   children: React.ReactNode;
 }
 
 /**
- * Componente responsável pelo background principal da Home.
- * Contém apenas o ImageBackground sem lógica adicional.
+ * Component responsible for the main Home background.
+ * Contains only the ImageBackground without additional logic.
  */
 export function HomeBackground({ children }: HomeBackgroundProps) {
   return (
@@ -18,6 +18,10 @@ export function HomeBackground({ children }: HomeBackgroundProps) {
       style={styles.background}
       resizeMode="cover"
     >
+      <Image
+        source={require('../../assets/images/ui/LinearGradient.png')}
+        style={styles.linearGradientOverlay}
+      />
       {children}
     </ImageBackground>
   );
@@ -29,4 +33,12 @@ const styles = StyleSheet.create({
     width: '100%',
     height: '100%',
   } as ViewStyle,
+  linearGradientOverlay: {
+    position: 'absolute',
+    width: '100%',
+    height: '100%',
+    top: 180,
+    left: 0,
+  } as ImageStyle,
 });
+

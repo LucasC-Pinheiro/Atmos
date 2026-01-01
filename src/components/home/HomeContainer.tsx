@@ -4,12 +4,12 @@ import { BottomPanel } from './BottomPanel';
 import { HouseIllustration } from './HouseIllustration';
 
 /**
- * Componente responsável pelo container principal e empilhamento dos elementos.
- * Mantém position: relative para permitir o posicionamento do Rectangle 364.
+ * Component responsible for the main container and element stacking.
+ * Maintains position: relative to allow positioning of Rectangle 364.
  *
- * Nota técnica: O Rectangle 364 usa position: absolute pois precisa ocupar
- * toda a largura e sobrepor outros elementos. Esta é a única exceção necessária
- * para manter o layout original.
+ * Technical note: Rectangle 364 uses position: absolute as it needs to occupy
+ * the entire width and overlay other elements. This is the only necessary exception
+ * to maintain the original layout.
  */
 export function HomeContainer() {
   return (

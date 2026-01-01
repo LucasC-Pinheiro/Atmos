@@ -2,8 +2,8 @@ import React from 'react';
 import { ImageBackground, StyleSheet, ViewStyle } from 'react-native';
 
 /**
- * Componente responsável apenas pela ilustração da casa.
- * Mantém centralização, altura e margem idênticas ao original.
+ * Component responsible only for the house illustration.
+ * Maintains centering, height, and margin identical to the original.
  */
 export function HouseIllustration() {
   return (

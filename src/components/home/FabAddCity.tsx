@@ -2,9 +2,9 @@ import React from 'react';
 import { Image, ImageStyle, StyleSheet, TouchableOpacity, ViewStyle } from 'react-native';
 
 /**
- * Componente responsável apenas pelo botão flutuante (FAB).
- * Posição exatamente igual ao original.
- * Preparado para uso futuro com navegação.
+ * Component responsible only for the floating action button (FAB).
+ * Position exactly equal to the original.
+ * Prepared for future use with navigation.
  */
 export function FabAddCity() {
   return (
